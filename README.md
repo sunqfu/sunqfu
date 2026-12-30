@@ -3,11 +3,11 @@
 <h1>Hi, I'm Sunqfu 👋</h1>
 
 <p>
-  <strong>Windows Desktop &amp; Web Developer</strong> · İzmir
+  <strong>Desktop Software &amp; Web Developer</strong> · İzmir, Türkiye
 </p>
 
 <p>
-  I build native Windows utilities with .NET &amp; WPF and clean web applications, focusing on polish, performance, and everyday usability.
+  I build native Windows tools and frontend experiences, with a focus on polished UX, practical features, and reliable releases.
 </p>
 
 <p>
@@ -22,14 +22,19 @@
 
 ---
 
-## Featured Projects
+## Pinned Projects
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Windows 10/11 Modern Cursor](https://github.com/sunqfu/Windows-10-11-Modern-Cursor)** | Complete Windows 10/11 cursor suite with 6 design collections, 210+ multi-DPI animated packs, and **Modern Cursor Studio** — a native desktop app with 1-click apply, live 30 FPS previews, and a custom color studio. | `C#` `.NET 10` `WPF` `Win32` | [Latest release](https://github.com/sunqfu/Windows-10-11-Modern-Cursor/releases/latest) |
-| **[GoodbyeDiscord](https://github.com/sunqfu/GoodbyeDiscord)** | Lightweight, security-hardened Windows DPI bypass client with custom presets, binary integrity checks, SHA-256 verified auto-updates, and 10 built-in languages. | `C#` `.NET 10` `WPF` `WinForms` | [Latest release](https://github.com/sunqfu/GoodbyeDiscord/releases/latest) |
-| **[MyMovieDB](https://github.com/sunqfu/MyMovieDB)** | Responsive movie browser powered by the TMDB API with live search, detail views, and Netlify Functions. | `JavaScript` `HTML5` `CSS3` `Netlify` | [Live demo](https://sunqfumoviedb.netlify.app) |
-| **[sunqfuAi](https://github.com/sunqfu/sunqfuAi-SaaS-Landing-Page)** | Modern, responsive SaaS landing page built with reusable components and clean visual hierarchy. | `React` `TypeScript` `Vite` `CSS3` | [Live demo](https://sunqfuai-landing.netlify.app) |
+| **[GoodbyeDiscord](https://github.com/sunqfu/GoodbyeDiscord)** | A lightweight Windows DPI bypass client with custom presets, binary integrity checks, SHA-256-verified updates, and 10 built-in languages. | `C#` `.NET 10` `WPF` `WinForms` | [Latest release](https://github.com/sunqfu/GoodbyeDiscord/releases/latest) |
+| **[Windows 10/11 Modern Cursor](https://github.com/sunqfu/Windows-10-11-Modern-Cursor)** | A cursor suite with 6 design collections, 210+ multi-DPI animated packs, and **Modern Cursor Studio** for one-click setup, live previews, and custom colors. | `C#` `.NET 10` `WPF` `Win32` | [Latest release](https://github.com/sunqfu/Windows-10-11-Modern-Cursor/releases/latest) |
+
+## More Projects
+
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[MyMovieDB](https://github.com/sunqfu/MyMovieDB)** | A responsive movie browser powered by TMDB, with live search, detail views, and Netlify Functions. | `JavaScript` `HTML5` `CSS3` `Netlify` | [Live demo](https://sunqfumoviedb.netlify.app) |
+| **[sunqfuAi](https://github.com/sunqfu/sunqfuAi-SaaS-Landing-Page)** | A responsive SaaS landing page built with reusable components and a clean visual hierarchy. | `React` `TypeScript` `Vite` `CSS3` | [Live demo](https://sunqfuai-landing.netlify.app) |
 
 ## Tech Stack
 
@@ -38,6 +43,3 @@
 | **Desktop & Windows** | `C#` · `.NET 10` · `WPF` · `WinForms` · `Win32 API` |
 | **Web & Frontend** | `TypeScript` · `JavaScript` · `React` · `Vite` · `HTML5` · `CSS3` · `Tailwind CSS` |
 | **Tooling & Packaging** | `Git` · `GitHub Actions` · `PowerShell` · `Inno Setup` |
-
-
-
