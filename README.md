@@ -39,12 +39,5 @@
 | **Web & Frontend** | `TypeScript` · `JavaScript` · `React` · `Vite` · `HTML5` · `CSS3` · `Tailwind CSS` |
 | **Tooling & Packaging** | `Git` · `GitHub Actions` · `PowerShell` · `Inno Setup` |
 
-## Contributions
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunqfu/sunqfu/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunqfu/sunqfu/output/github-snake.svg" />
-    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/sunqfu/sunqfu/output/github-snake.svg" />
-  </picture>
-</div>
+
